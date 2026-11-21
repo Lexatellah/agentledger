@@ -1,0 +1,1 @@
+const p=new URLSearchParams(location.search);document.getElementById("origin").textContent=p.get("origin")||"";const t=document.getElementById("target");if(p.get("url"))t.href=p.get("url");

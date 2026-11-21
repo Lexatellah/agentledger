@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><title>AgentLedger — Settings</title><link rel="stylesheet" href="options.css"></head><body>
+<main>
+<h1>AgentLedger — Settings</h1><p class="lede">Local-first. No network. No telemetry. All data stays on this device.</p>
+<div id="locked-banner" hidden><p class="warn">Log is currently encrypted and locked. Open the popup and unlock with your passphrase to view stats or verify the chain.</p></div>
+<section><h2>Encryption</h2><p>Optionally encrypt the local log with a passphrase (AES-GCM-256, PBKDF2 250k iterations).</p>
+<div id="enc-off"><input type="password" id="enc-pass" placeholder="New passphrase (min 8 chars)"><input type="password" id="enc-pass2" placeholder="Confirm passphrase"><button id="enc-enable" class="primary">Enable encryption</button><p class="err" id="enc-err"></p></div>
+<div id="enc-on" hidden><p class="ok">Encryption is enabled.</p><button id="enc-disable" class="danger">Disable encryption</button><button id="enc-lock">Lock now</button></div></section>
+<section><h2>Integrity</h2><p>Recompute every hash in the log chain and confirm nothing has been modified outside the extension.</p><button id="verify-btn" class="primary">Verify log integrity</button><p id="verify-out" class="small" style="margin-top:8px"></p></section>
+<section><h2>Stats</h2><div id="stats">Loading…</div></section>
+<section><h2>Export / Import</h2><p class="warn">Exports are plaintext JSON. Store the file securely.</p><button id="export-plain">Export log (plaintext JSON)</button><div style="margin-top:8px"><input type="file" id="import-file" accept="application/json"><button id="import-btn">Import (merge)</button></div><p class="err" id="import-err"></p></section>
+<section><h2>Danger zone</h2><button id="clear-all" class="danger">Clear all local data</button><p class="err" id="clear-err"></p></section>
+<section><h2>About</h2><p>AgentLedger v1.1.1. MIT licensed. Records: navigation, clicks (element label only), form submissions (origin + method only). Never records: text you type, input values, textarea content, password fields, clipboard.</p></section>
+</main>
+<script type="module" src="options.js"></script></body></html>
