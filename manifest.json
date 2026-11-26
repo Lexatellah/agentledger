@@ -2,7 +2,7 @@
     "manifest_version":  3,
     "name":  "AgentLedger",
     "version":  "1.1.1",
-    "description":  "Local-first audit. No telemetry.",
+    "description":  "Local-first browser audit: see which apps can access your accounts, log and block sites, tamper-evident. No telemetry.",
     "permissions":  [
                         "storage",
                         "webNavigation",
@@ -22,5 +22,11 @@
     "options_ui":  {
                        "page":  "options.html",
                        "open_in_tab":  true
-                   }
+                   },
+    "icons":  {
+                  "16":  "icon16.png",
+                  "32":  "icon32.png",
+                  "48":  "icon48.png",
+                  "128":  "icon128.png"
+              }
 }

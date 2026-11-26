@@ -10,7 +10,7 @@ Local-first audit and kill-switch for your browser.
 
 ## Does NOT
 - No network calls, no telemetry, no remote code.
-- No OS process monitoring (Playwright, Puppeteer, CDP) — needs a native app.
+- No OS process monitoring (Playwright, Puppeteer, CDP) â€” needs a native app.
 - No text/input/password capture.
 - No cross-device sync.
 
